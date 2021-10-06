@@ -12,6 +12,6 @@ For each stack, we will discuss the following:
 
 ## Contents
 [MERN](https://github.com/ted-miller92/it115wiki/wiki/MERN)
-[MEAN]
+[MEAN](https://github.com/ted-miller92/it115wiki/wiki/MEAN)
 [MEVN]
 [LAMP]
