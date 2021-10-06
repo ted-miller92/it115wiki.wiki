@@ -3,6 +3,13 @@
 We will each be doing research on four popular software stacks for Web Development
 LAMP, MERN, MEVN and MEAN
 
+For each stack, we will discuss the following:
+* Brief history
+* Popularity
+* Pros/Cons
+* Uses
+* Why it would be used
+
 ## Contents
 [MERN](https://github.com/ted-miller92/it115wiki/wiki/MERN)
 [MEAN]
