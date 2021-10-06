@@ -16,3 +16,8 @@ Written by one developer, Evan You, VueJS builds off other major frameworks such
 As previously mentioned, the main difference that makes MEVN different from other stacks is the use of VueJS. While not as popular as the other JaveScript frameworks such as Angular and React, what draws people to VueJS is it's easy learning curve. 
 
 Developers have claimed that VueJs is a framework that is easy to introduce new people to.
+
+# Pros and Cons  
+Content goes here.  
+
+# Uses
