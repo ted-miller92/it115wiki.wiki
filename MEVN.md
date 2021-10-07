@@ -1,30 +1,30 @@
 # Introduction
 
-The MEVN stack is a web development stack that consists of the following softwares/frameworks: **MongoDB, ExpressJS, VueJS,** and **Node.js.**  
+The MEVN stack is a web development stack that consists of the following softwares/frameworks: **MongoDB, Express.js, Vue.js,** and **Node.js.**  
 
 # Brief History
 
-Just like other similar stacks, MEVN is an open-source JavaScript software stack that allows developers to build dynamic websites and web applications. However, what makes MEVN different from MEAN and MERN, is the use of **VueJS**.  
+Just like other similar stacks, MEVN is an open-source JavaScript software stack that allows developers to build dynamic websites and web applications. However, what makes MEVN different from MEAN and MERN, is the use of **Vue.js**.  
   
-While Angular and React are both great front-end frameworks with each having its own intricacies, VueJS is much more easier to learn based on its approachability and versatility. However, VueJS is a newer framework between the three which makes it not as popular as Angular or React, but is still a fan favorite.
+While Angular and React are both great front-end frameworks with each having its own intricacies, Vue.js is much more easier to learn based on its approachability and versatility. However, Vue.js is a newer framework between the three which makes it not as popular as Angular or React, but is still a fan favorite.
 
-Written by one developer, Evan You, VueJS builds off other major frameworks such as Angular, Ember, and React. You's primary focus in developing VueJS was to take the JS tools from other frameworks and improve them, making the writing code with VueJS faster and easier.  
+Written by one developer, Evan You, VueJS builds off other major frameworks such as Angular, Ember, and React. You's primary focus in developing Vue.js was to take the JS tools from other frameworks and improve them, making the writing code with Vue.js faster and easier.  
   
 ## MongoDB
 
 MongoDB is a NoSQL database that is mainly used for high-volume data storage. Unlike other databases, MongoDB takes advantage of collections and documents as opposed to tables and rows. MongoDB is popular to use in many web development stacks due to its ability to store JSON documents making it easier to interact with the data it stores.
 
-## ExpressJS
+## Express.js
 
-ExpressJS is a web framework within the Node runtime environment. It contains a library of mechanisms that allow developers to easily create web applications through its handling of request endpoints, cookies, etc. It is popular within web development stacks for its utility in the back-end of a web server.
+Express.js is a web framework within the Node runtime environment. It contains a library of mechanisms that allow developers to easily create web applications through its handling of request endpoints, cookies, etc. It is popular within web development stacks for its utility in the back-end of a web server.
 
-## VueJS
+## Vue.js
 
-VueJS is a progressive JaveScript framework that enables developers to build user interfaces and single-page applications. It is known for its fast-paced learning curve and eary-to-learn, approachable library. It is what helps set the MEVN stack apart from the other popular web development stacks.
+Vue.js is a progressive JaveScript framework that enables developers to build user interfaces and single-page applications. It is known for its fast-paced learning curve and easy-to-learn, approachable library. It is what helps set the MEVN stack apart from the other popular web development stacks.
 
-## NodeJS
+## Node.js
 
-
+Node.js is a JavaScript runtime environment that enables users to run JavaScript on a server. It is used to build server-side applications through a command line or script which can help assist in displaying a web page. Its popularity in a web development stack is due to its efficiency in displaying real-time data-driven applications across multiple devices and platforms. 
 
 # Popularity
 
