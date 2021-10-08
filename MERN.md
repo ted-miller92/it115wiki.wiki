@@ -28,6 +28,7 @@ Express is one of these packages, and it is a framework that helps developers bu
 
 ## React
 
+React is a JavaScript library for front-end development. It was developed by Jordan Walke at Facebook in the 
 # Popularity
 
 # Pros and Cons
