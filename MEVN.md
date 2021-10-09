@@ -30,20 +30,26 @@ Node.js is a JavaScript runtime environment that enables users to run JavaScript
 
 As previously mentioned, the main difference that makes MEVN different from other stacks is the use of VueJS. While not as popular as the other JaveScript frameworks such as Angular and React, what draws people to VueJS is it's easy learning curve. 
 
-Developers have claimed that VueJs is a framework that is easy to introduce new people to.
+Developers have claimed that Vue.js is a framework that is easy to introduce new people to, as one will not need in-depth knowledge of libraries, JSX or TypeScript. As long as a person has the basic knowledge of HTML, CS, and JavaScript, Vue.js will be easy for them to learn.
 
 # Pros and Cons  
-Content goes here.  
-
+Since the only thing that sets the MEVN stack apart from other stacks is Vue.js, this section will focus on the Pros and Cons of Vue.js.  
+  
+**Pros:** Vue.js is not only popular because of its easy learning curve, but also because of its features in manipulating a DOM. In Vue.js, developers can take advantage of rendering a virtual DOM which improves the speed for rendering a DOM on a website. In relation, Vue.js also takes advantage of two-way data binding which enables developers to easily update model data.
+  
+**Cons:** One major cons of Vue.js is its popularity. Since it is still a young framework, there is currently not a lot of support amongst the community nor does it have financial support from large enterprises. Also, since it is still a fairly new framework there are a lack of experienced developers out in the labor market.  
+  
 # Uses
+Just like LAMP and MEAN, the MEVN stack is used to create web applications via both front-end and back-end to make a website fully functional website. 
 
-# Why use MEVN?
-
+# Why use MEVN?  
+With all the popular web development stacks out there such as LAMP and MEAN, why would one use a MEVN stack? One major advantage of using MEVN stack is the use of Vue.js to handle the front-end development framework. With Vue.js, users can easily use a single language (JavaScript) throughout each component of the stack. Also, due to Vue.js' easy learning curve, MEVN can be easy to work with for newer developers.
 
 # Works Cited
 
 [What is MEVN stack? via Educative.io](https://www.educative.io/edpresso/what-is-mevn-stack)  
 [What is MEVN stack? via GeeksforGeeks](https://www.geeksforgeeks.org/what-is-mevn-stack/)  
 [What is MongoDB](https://www.guru99.com/what-is-mongodb.html)  
-[What is Vue.js, and Why is it Cool?](https://linuxhint.com/about_vue_js/)
+[What is Vue.js, and Why is it Cool?](https://linuxhint.com/about_vue_js/)  
+[Pros and Cons of Vue.js](https://www.altexsoft.com/blog/engineering/pros-and-cons-of-vue-js/)
 
