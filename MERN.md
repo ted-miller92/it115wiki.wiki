@@ -28,12 +28,30 @@ Express is one of these packages, and it is a framework that helps developers bu
 
 ## React
 
-React is a JavaScript library for front-end development. It was developed by Jordan Walke at Facebook in the 
+React is a JavaScript library for front-end development. It was developed by Jordan Walke at Facebook in the early 2010s. It didn't take long for the library to gain traction among developers, and today it is used by Netflix, AirBnB, Discord, WhatsApp among many others. 
+
+Rract is a component-based architecture. This means the front-end user experience is a collection of individual components that can be repurposed or resused. For example, if you have browsed Netflix, each movie you browse through can be thought of as a "movie" component, and this can have inside of it a "summary" component, or a "genre" component. Breaking up the design into smaller pieces makes each one more simple and quick to edit or manipulate. 
+
+Another aspect that makes React useful is that each of these components can be updated from the server without refreshing the entire page. This reduces network traffic and offers a more seamless experience.
+
 # Popularity
 
-# Pros and Cons
+The following from the [2020 Stack Overflow User Survery](https://insights.stackoverflow.com/survey/2020#most-popular-technologies) shows that React has become slightly more popular than Angular recently. 
+
+This shows that Node.js is one of the most popular tools among developers as well, so it is probably safe to say that the MERN stack is among the most popular stacks in the last year or so.
+
+# Pros and Cons 
+One of the great advantages of using MERN is that it is open-source. All documentation is available to developers and there is a wide online community of folks using the technology, so finding solutions to problems that arise will be easier than in other cases. 
+
+Another advantage of using the MERN stack is that every line of code is written in one language, that being JavaScript. Even the documents of MongoDB are written in a format based on JSON (JavaScript Object Notation). This makes it simple to switch between server-side and client-side coding, without having to change syntax or styling. 
+
+One disadvantage of using MERN is that react is just a library of code, not a complete framework like Angular or something like Django (for Python). This requires the inclusion of other third-party libraries which can add up and create dependency issues as projects grow in scale.
+
+Related to scale, and for similar reasons, MERN is not ideal for large projects and is best suited for single-page applications.
 
 # Uses
+
+Some of the major real-world example of MERN implementation are brands like UberEats, Facebook/Instagram and Walmart. 
 
 # Works Cited
 * [MERN Stack from GeeksForGeeks](https://www.geeksforgeeks.org/mern-stack/)
@@ -41,3 +59,5 @@ React is a JavaScript library for front-end development. It was developed by Jor
 * [About MongoDB](https://www.mongodb.com/company)
 * [MongoDB Introduction](https://blockchainsimplified.com/blog/mongodb-introduction/)
 * [A brief history of Node.js](https://nodejs.dev/learn/a-brief-history-of-nodejs)
+* [Understanding Component-Based Architecture](https://medium.com/@dan.shapiro1210/understanding-component-based-architecture-3ff48ec0c238)
+* [Why Choose MERN Stack](https://medium.com/aeologic/why-choose-mern-stack-323b4d95e4ea)
