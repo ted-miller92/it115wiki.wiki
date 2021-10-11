@@ -38,6 +38,8 @@ Another aspect that makes React useful is that each of these components can be u
 
 The following from the [2020 Stack Overflow User Survery](https://insights.stackoverflow.com/survey/2020#most-popular-technologies) shows that React has become slightly more popular than Angular recently. 
 
+
+
 This shows that Node.js is one of the most popular tools among developers as well, so it is probably safe to say that the MERN stack is among the most popular stacks in the last year or so.
 
 # Pros and Cons 
