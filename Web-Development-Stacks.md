@@ -1,0 +1,19 @@
+# Introduction
+A software stack is simply a collection of all the software required to design, write and implement a website or web application. It includes the database, server-side programming and front end implementation methods that ultimately make up the entire app. 
+
+There is much to consider when starting a project, and it is probably a good idea to have all the requirements in mind before researching all the different technologies that exist to make web development easier. 
+
+We will be comparing four popular software stacks for Web Development: LAMP, MERN, MEVN and MEAN
+
+For each stack, we will discuss the following:
+* The brief history of the stack.
+* The stack's popularity throughout development history.
+* The stack's pros and cons
+* The uses of the stack itself
+* Why the stack would be used
+
+# Contents
+* [MERN](https://github.com/ted-miller92/it115wiki/wiki/MERN)
+* [MEAN](https://github.com/ted-miller92/it115wiki/wiki/MEAN)
+* [MEVN](https://github.com/ted-miller92/it115wiki/wiki/MEVN)
+* [LAMP](https://github.com/ted-miller92/it115wiki/wiki/History-of-lamp-stack)
