@@ -1,1 +1,1 @@
-authors: [Ted Miller](https://github.com/ted-miller92)[Gina]()[Arthur]()[Emmy]()[Barbara Smith]()
+authors: [Ted Miller](https://github.com/ted-miller92), [Gina](), [Arthur](), [Emmy](), [Barbara Smith]()
