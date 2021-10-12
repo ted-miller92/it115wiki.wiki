@@ -23,10 +23,10 @@ The MEAN stack isn’t all good news for web application development, Javascript
 As with choosing any stack, research into the pros and cons should be done and extensive analysis should be done in picking the right stack for your development team and resources before development has begun. As with anything, there are many other similarly lightweight and versatile choices out there to choose from.
 
 # Works Cited
-[ MEAN Stack: A Complete Guide](https://www.ibm.com/cloud/learn/mean-stack-explained)
-[What’s After the MEAN Stack?](https://www.singlestore.com/blog/whats-after-the-mean-stack/)
-[MEAN and MERN Stacks: Full Stack JavaScript Development Explained](https://www.altexsoft.com/blog/engineering/mean-mern-javascript-full-stack/)
-[What is The MEAN STACK?](https://jeremyvsjeremy.medium.com/what-is-the-mean-stack-9d11ae2cd384)
-[MongoDB Basics](https://www.mongodb.com/basics)
-[What is Express.js?](https://www.besanttechnologies.com/what-is-expressjs)
-[Node.js - Introduction](https://www.tutorialspoint.com/nodejs/nodejs_introduction.htm)
+* [ MEAN Stack: A Complete Guide](https://www.ibm.com/cloud/learn/mean-stack-explained)
+* [What’s After the MEAN Stack?](https://www.singlestore.com/blog/whats-after-the-mean-stack/)
+* [MEAN and MERN Stacks: Full Stack JavaScript Development Explained](https://www.altexsoft.com/blog/engineering/mean-mern-javascript-full-stack/)
+* [What is The MEAN STACK?](https://jeremyvsjeremy.medium.com/what-is-the-mean-stack-9d11ae2cd384)
+* [MongoDB Basics](https://www.mongodb.com/basics)
+* [What is Express.js?](https://www.besanttechnologies.com/what-is-expressjs)
+* [Node.js - Introduction](https://www.tutorialspoint.com/nodejs/nodejs_introduction.htm)
