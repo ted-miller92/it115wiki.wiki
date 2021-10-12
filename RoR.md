@@ -21,3 +21,16 @@ Rails is not free of flaws. Since the framework is constantly evolving, it can b
 ## Summary
 
 So, then, why RoR? Continued performance growth potential in many aspects makes it worth the consideration. More and more developers are expanding their knowledge of using Rails and it continues to exhibit strong contendership in efficiency, cost effectiveness, and in having a very vast, strong, and active community of helpful individuals!
+
+## Works Cited
+
+The Rails Doctrine
+https://www.coursereport.com/blog/lamp-stack-vs-mean-stack-vs-ruby-on-rails
+https://habr.com/en/post/538996/
+https://learn.g2.com/ruby-on-rails
+https://onix-systems.com/blog/advantages-of-web-development-with-Ruby-on-Rails
+https://www.rswebsols.com/tutorials/programming/ruby-on-rails-ror-web-development
+https://fullscale.io/blog/ruby-on-rails-pros-and-cons/
+https://www.techmagic.co/blog/nodejs-vs-ruby-on-rails/
+https://en.wikipedia.org/wiki/Ruby_on_Rails
+https://onix-systems.com/blog/advantages-of-web-development-with-Ruby-on-Rails
