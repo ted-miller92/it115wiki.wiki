@@ -3,7 +3,7 @@ A software stack is simply a collection of all the software required to design, 
 
 There is much to consider when starting a project, and it is probably a good idea to have all the requirements in mind before researching all the different technologies that exist to make web development easier. 
 
-We will be comparing four popular software stacks for Web Development: LAMP, MERN, MEVN and MEAN
+We will be comparing five popular software stacks for Web Development: LAMP, MERN, MEVN, MEAN and Ruby on Rails
 
 For each stack, we will discuss the following:
 * The brief history of the stack.
@@ -17,3 +17,4 @@ For each stack, we will discuss the following:
 * [MEAN](https://github.com/ted-miller92/it115wiki/wiki/MEAN)
 * [MEVN](https://github.com/ted-miller92/it115wiki/wiki/MEVN)
 * [LAMP](https://github.com/ted-miller92/it115wiki/wiki/LAMP)
+* [RoR](https://github.com/ted-miller92/it115wiki/wiki/RoR)
