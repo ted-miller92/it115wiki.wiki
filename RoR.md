@@ -17,3 +17,7 @@ As mentioned before, the paradigm of CoC allows developers to create less code t
 Unfortunately, efficiency does not always equal effectiveness.
 
 Rails is not free of flaws. Since the framework is constantly evolving, it can become at times chaotic to remain consistent with so many changes occurring. Some web hosts remain comfortable using less resource-intensive solutions like PHP. Due to uncertainty of securing more experienced Rails professionals, many individuals look to Java developers for their business solutions. And, RoR remains inferior to their C or Java peers regarding performance.
+
+## Summary
+
+So, then, why RoR? Continued performance growth potential in many aspects makes it worth the consideration. More and more developers are expanding their knowledge of using Rails and it continues to exhibit strong contendership in efficiency, cost effectiveness, and in having a very vast, strong, and active community of helpful individuals!
