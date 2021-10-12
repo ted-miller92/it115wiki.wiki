@@ -13,8 +13,8 @@ For each stack, we will discuss the following:
 * Why the stack would be used
 
 # Contents
-* [MERN](https://github.com/ted-miller92/it115wiki/wiki/MERN)
-* [MEAN](https://github.com/ted-miller92/it115wiki/wiki/MEAN)
-* [MEVN](https://github.com/ted-miller92/it115wiki/wiki/MEVN)
-* [LAMP](https://github.com/ted-miller92/it115wiki/wiki/LAMP)
-* [RoR](https://github.com/ted-miller92/it115wiki/wiki/RoR)
+* [MERN](https://github.com/ted-miller92/it115wiki/wiki/MERN) by Ted
+* [MEAN](https://github.com/ted-miller92/it115wiki/wiki/MEAN) by Gina
+* [MEVN](https://github.com/ted-miller92/it115wiki/wiki/MEVN) by Arthur
+* [LAMP](https://github.com/ted-miller92/it115wiki/wiki/LAMP) by Emmy
+* [RoR](https://github.com/ted-miller92/it115wiki/wiki/RoR) by Barbara
