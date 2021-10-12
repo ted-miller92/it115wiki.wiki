@@ -26,4 +26,4 @@ MySQL is a multithreaded, multi-user, SQL database management system,[10] acquir
 
 PostgreSQL is also an ACID-compliant object-relational database management system developed by PostgreSQL Global Development Group.
 
-MongoDB is a web-scale[12] NoSQL database that eschews the traditional relational database structure in favor of JSON-like documents with dynamic schemas (calling the format BSON), making the integration of data in certain types of applications easier and faster.  
+MongoDB is a web-scale[12] NoSQL database that eschews the traditional relational database structure in favor of JSON-like documents with dynamic schemas (calling the format BSON), making the integration of data in certain types of applications easier and faster.
