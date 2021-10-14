@@ -42,6 +42,10 @@ Since the only thing that sets the MEVN stack apart from other stacks is Vue.js,
 # Uses
 Just like LAMP and MEAN, the MEVN stack is used to create web applications via both front-end and back-end to make a website fully functional website. 
 
+Some example websites that use MEVN:
+
+<a href="www.nintendo.com"><img src="https://1000logos.net/wp-content/uploads/2021/04/Nintendo-logo.png" width="200"/></a>
+
 # Why use MEVN?  
 With all the popular web development stacks out there such as LAMP and MEAN, why would one use a MEVN stack? One major advantage of using MEVN stack is the use of Vue.js to handle the front-end development framework. With Vue.js, users can easily use a single language (JavaScript) throughout each component of the stack. Also, due to Vue.js' easy learning curve, MEVN can be easy to work with for newer developers.
 
